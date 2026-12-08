@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "edition": "time-series",
+   "id": "2cd16ba8-d80d-4dba-8e0a-428d3b442c2a",
+   "links": {
+    "dataset": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly",
+     "id": "wellbeing-quarterly"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/9",
+     "id": "9"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series"
+    },
+    "versions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions"
+    }
+   },
+   "state": "published"
+  }
+ ],
+ "count": 1,
+ "offset": 0,
+ "limit": 20,
+ "total_count": 1
+}

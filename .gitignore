@@ -1,0 +1,14 @@
+# Secrets. Never commit. See .env.example for the template.
+.env
+.env.*
+!.env.example
+
+runs/
+*.db
+*.db-wal
+*.db-shm
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

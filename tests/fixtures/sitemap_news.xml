@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://example.com/news/flooding-report.html</loc>
+    <lastmod>2026-08-09T10:00:00Z</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Example Times</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-09T08:15:00Z</news:publication_date>
+      <news:title>Flooding report finds drainage at fault</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://example.com/img/flood-1.jpg</image:loc>
+      <image:caption>High water on Mill Street</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/img/flood-2.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:content_loc>https://example.com/video/flood.mp4</video:content_loc>
+      <video:title>Aerial footage</video:title>
+      <video:duration>45</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://example.com/news/plain.html</loc>
+  </url>
+</urlset>

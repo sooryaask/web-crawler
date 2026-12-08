@@ -1,0 +1,4 @@
+{
+ "status": 404,
+ "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>api/xbrl/companyconcept/CIK0000320193/us-gaap/NotAConceptAtAll.json</Key><RequestId>6MYKAE2D6GVB84VR</RequestId><HostId>c05bUyY6tYz3YsRsz06zi6RIzmpZkfPNDT/lmELKop0MCiQW63Gu5UATpcEBwmZpiYaGmJObV3dXqcpMoHQRHltVRiLHXFxA</HostId></Error>"
+}

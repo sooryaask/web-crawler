@@ -1,0 +1,51 @@
+{
+ "contacts": [
+  {
+   "email": "qualityoflife@ons.gov.uk",
+   "name": "Will Shufflebottom, Owain Birrell, Pavan Bains and Geeta Kerai",
+   "telephone": "+44 300 0671543"
+  }
+ ],
+ "description": "Seasonally and non seasonally-adjusted quarterly estimates of life satisfaction, feeling that the things done in life are worthwhile, happiness and anxiety in the UK.",
+ "keywords": [
+  "well-being"
+ ],
+ "id": "wellbeing-quarterly",
+ "last_updated": "2023-12-13T09:40:24.204Z",
+ "links": {
+  "editions": {
+   "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions"
+  },
+  "latest_version": {
+   "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/9",
+   "id": "9"
+  },
+  "self": {
+   "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly"
+  },
+  "taxonomy": {
+   "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/wellbeing"
+  }
+ },
+ "methodologies": [
+  {
+   "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingquarterlyestimatestechnicalreport",
+   "title": "Personal well-being quarterly estimates technical report"
+  }
+ ],
+ "national_statistic": false,
+ "next_release": "TBC",
+ "qmi": {
+  "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi"
+ },
+ "related_datasets": [
+  {
+   "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/ukmeasuresofnationalwellbeing",
+   "title": "Personal well-being in the UK"
+  }
+ ],
+ "release_frequency": "Quarterly",
+ "state": "published",
+ "title": "Quarterly personal well-being estimates",
+ "unit_of_measure": "Percentage"
+}

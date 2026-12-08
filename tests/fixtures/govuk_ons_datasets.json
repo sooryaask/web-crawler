@@ -1,0 +1,418 @@
+{
+ "items": [
+  {
+   "contacts": [
+    {
+     "email": "qualityoflife@ons.gov.uk",
+     "name": "Will Shufflebottom, Owain Birrell, Pavan Bains and Geeta Kerai",
+     "telephone": "+44 300 0671543"
+    }
+   ],
+   "description": "Seasonally and non seasonally-adjusted quarterly estimates of life satisfaction, feeling that the things done in life are worthwhile, happiness and anxiety in the UK.",
+   "keywords": [
+    "well-being"
+   ],
+   "id": "wellbeing-quarterly",
+   "last_updated": "2023-12-13T09:40:24.204Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/9",
+     "id": "9"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/wellbeing"
+    }
+   },
+   "methodologies": [
+    {
+     "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingquarterlyestimatestechnicalreport",
+     "title": "Personal well-being quarterly estimates technical report"
+    }
+   ],
+   "national_statistic": false,
+   "next_release": "TBC",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi"
+   },
+   "related_datasets": [
+    {
+     "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/datasets/ukmeasuresofnationalwellbeing",
+     "title": "Personal well-being in the UK"
+    }
+   ],
+   "release_frequency": "Quarterly",
+   "state": "published",
+   "title": "Quarterly personal well-being estimates",
+   "unit_of_measure": "Percentage"
+  },
+  {
+   "contacts": [
+    {
+     "email": "QualityOfLife@ons.gov.uk",
+     "name": "Rachel Mullis, Joe Shepherd and Geeta Kerai",
+     "telephone": "+44 3000 671 543"
+    }
+   ],
+   "description": "Estimates of life satisfaction, feeling that the things done in life are worthwhile, happiness and anxiety at the UK, country, regional, county, local and unitary authority level.",
+   "keywords": [
+    "well-being"
+   ],
+   "id": "wellbeing-local-authority",
+   "last_updated": "2023-12-13T09:40:21.928Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-local-authority/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-local-authority/editions/time-series/versions/4",
+     "id": "4"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-local-authority"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/wellbeing"
+    }
+   },
+   "national_statistic": true,
+   "next_release": "TBC",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi"
+   },
+   "related_datasets": [
+    {
+     "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringnationalwellbeing/april2022tomarch2023",
+     "title": "Personal well-being in the UK: April 2022 to March 2023"
+    }
+   ],
+   "release_frequency": "Annual",
+   "state": "published",
+   "title": "Personal well-being estimates by local authority",
+   "unit_of_measure": "Percentage"
+  },
+  {
+   "contacts": [
+    {
+     "email": "health.data@ons.gov.uk",
+     "name": "Data Insights and Data Science team",
+     "telephone": "+44 1329 444110"
+    }
+   ],
+   "description": "Provisional counts of the number of deaths registered in England and Wales, by region, in the latest weeks for which data are available.",
+   "keywords": [
+    "Deaths",
+    "weekly deaths"
+   ],
+   "id": "weekly-deaths-region",
+   "last_updated": "2026-07-01T10:46:27.849Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-region/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-region/editions/time-series/versions/121",
+     "id": "121"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-region"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths"
+    }
+   },
+   "national_statistic": true,
+   "next_release": "24 June 2026",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/mortalitystatisticsinenglandandwalesqmi"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "Deaths registered weekly in England and Wales by region"
+  },
+  {
+   "contacts": [
+    {
+     "email": "health.data@ons.gov.uk",
+     "name": "Sarah Caul",
+     "telephone": "+44 1329 444110"
+    }
+   ],
+   "description": "Provisional counts of the number of deaths registered in England and Wales, including deaths involving the coronavirus (COVID-19), by local authority, health board and place of death in the latest weeks for which data are available.",
+   "keywords": [
+    "Deaths",
+    "weekly deaths"
+   ],
+   "id": "weekly-deaths-local-authority",
+   "last_updated": "2024-01-09T10:10:57.755Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-local-authority/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-local-authority/editions/2023/versions/50",
+     "id": "50"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-local-authority"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths"
+    }
+   },
+   "national_statistic": true,
+   "next_release": "17 January 2024",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/mortalitystatisticsinenglandandwalesqmi"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "Death registrations and occurrences by local authority and place of death"
+  },
+  {
+   "contacts": [
+    {
+     "email": "health.data@ons.gov.uk",
+     "name": "Sarah Caul",
+     "telephone": "+44 1329 444110"
+    }
+   ],
+   "description": "Provisional counts of the number of deaths registered in Wales, by health board and place of death, in the latest weeks for which data are available.",
+   "keywords": [
+    "Deaths",
+    "weekly deaths"
+   ],
+   "id": "weekly-deaths-health-board",
+   "last_updated": "2024-01-09T10:11:08.441Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-health-board/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-health-board/editions/2023/versions/50",
+     "id": "50"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-health-board"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths"
+    }
+   },
+   "national_statistic": true,
+   "next_release": "17 January 2024",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/mortalitystatisticsinenglandandwalesqmi"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "Death registrations and occurrences by health board and place of death"
+  },
+  {
+   "contacts": [
+    {
+     "email": "health.data@ons.gov.uk",
+     "name": "Data Insights and Data Science team",
+     "telephone": "+44 1329 444110"
+    }
+   ],
+   "description": "Provisional counts of the number of deaths registered in England and Wales, by age and sex, in the latest weeks for which data are available.",
+   "keywords": [
+    "Deaths",
+    "weekly deaths"
+   ],
+   "id": "weekly-deaths-age-sex",
+   "last_updated": "2026-07-01T10:46:24.825Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-age-sex/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-age-sex/editions/2026/versions/20",
+     "id": "20"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/weekly-deaths-age-sex"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths"
+    }
+   },
+   "national_statistic": true,
+   "next_release": "24 June 2026",
+   "qmi": {
+    "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/mortalitystatisticsinenglandandwalesqmi"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "Deaths registered weekly in England and Wales by age and sex"
+  },
+  {
+   "contacts": [
+    {
+     "email": "subnational.trade@ons.gov.uk",
+     "name": "Extended Trade Statistics team",
+     "telephone": "+44 1633 456221"
+    }
+   ],
+   "description": "Breakdown of exports and imports of UK trade in services by industry, country and service type on a balance of payments basis. Data are subject to disclosure control.",
+   "keywords": [
+    "trade",
+    "trade in services",
+    "industry",
+    "exports",
+    "imports"
+   ],
+   "id": "uk-trade-services-industry-country-service-type",
+   "last_updated": "2026-11-24T09:30:00.094Z",
+   "license": "Open Government Licence v3.0",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-trade-services-industry-country-service-type/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-trade-services-industry-country-service-type/editions/2016-2024/versions/1",
+     "id": "1"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-trade-services-industry-country-service-type"
+    }
+   },
+   "next_release": "To be announced",
+   "qmi": {},
+   "state": "published",
+   "title": "UK trade in services by industry, country and service type",
+   "type": "static",
+   "topics": [
+    "5631"
+   ]
+  },
+  {
+   "contacts": [
+    {
+     "email": "realtime.indicators@ons.gov.uk",
+     "name": "Real time indicators team",
+     "telephone": "+44 1633 560344"
+    }
+   ],
+   "description": "These data series are experimental faster indicators for monitoring UK spending using debit and credit cards.",
+   "id": "uk-spending-on-cards",
+   "last_updated": "2024-05-16T09:00:13.637Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-spending-on-cards/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-spending-on-cards/editions/time-series/versions/130",
+     "id": "130"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-spending-on-cards"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/economy/economicoutputandproductivity/productivitymeasures"
+    }
+   },
+   "national_statistic": false,
+   "next_release": "To be announced",
+   "qmi": {
+    "href": "https://www.bankofengland.co.uk/payment-and-settlement/chaps-faster-indicator"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "UK spending on credit and debit cards",
+   "type": "filterable"
+  },
+  {
+   "contacts": [
+    {
+     "email": "idbras@ons.gov.uk",
+     "name": "Becky Shaw",
+     "telephone": "+44 1633 456902"
+    }
+   ],
+   "description": "The data contained in these tables are numbers of enterprises and local units produced from a snapshot of the Inter-Departmental Business Register (IDBR) taken on 12 March 2021. This dataset contains details of the number of VAT and/or PAYE based enterprises and local units in districts, counties and unitary authorities within region and country by broad industry group.",
+   "keywords": [
+    "enterprises",
+    "local units,IDBR,business counts,Inter-Departmental Business Register"
+   ],
+   "id": "uk-business-by-enterprises-and-local-units",
+   "last_updated": "2022-11-03T09:50:09.932Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-business-by-enterprises-and-local-units/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-business-by-enterprises-and-local-units/editions/2022/versions/1",
+     "id": "1"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/uk-business-by-enterprises-and-local-units"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/businessindustryandtrade/business/businessservices"
+    }
+   },
+   "next_release": "To be announced",
+   "publications": [
+    {
+     "href": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation",
+     "title": "UK Business: Activity, Size and Location"
+    }
+   ],
+   "qmi": {
+    "href": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/methodologies/ukbusinessactivitysizeandlocationqmi"
+   },
+   "release_frequency": "Annual",
+   "state": "published",
+   "title": "UK Business: Activity, Size and Location",
+   "unit_of_measure": "Count",
+   "type": "filterable"
+  },
+  {
+   "contacts": [
+    {
+     "email": "realtime.indicators@ons.gov.uk",
+     "name": "Real time indicators team",
+     "telephone": "+44 1633 560344"
+    }
+   ],
+   "description": "Experimental dataset for business indices covering the UK as part of the real-time indicators release to help better understand economic activity and social change in the UK.",
+   "id": "traffic-camera-activity",
+   "last_updated": "2024-06-20T09:00:45.082Z",
+   "links": {
+    "editions": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/traffic-camera-activity/editions"
+    },
+    "latest_version": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/traffic-camera-activity/editions/time-series/versions/105",
+     "id": "105"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/traffic-camera-activity"
+    },
+    "taxonomy": {
+     "href": "https://api.beta.ons.gov.uk/v1/businessindustryandtrade/business/activitysizeandlocation"
+    }
+   },
+   "national_statistic": false,
+   "next_release": "To be announced",
+   "qmi": {
+    "href": "https://datasciencecampus.ons.gov.uk/projects/estimating-vehicle-and-pedestrian-activity-from-town-and-city-traffic-cameras/"
+   },
+   "release_frequency": "Weekly",
+   "state": "published",
+   "title": "Traffic Camera Activity",
+   "type": "filterable"
+  }
+ ],
+ "count": 10,
+ "offset": 0,
+ "limit": 10,
+ "total_count": 339
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/bad1.html</loc><lastmod>not a date at all</lastmod></url>
+  <url><loc>https://example.com/bad2.html</loc><lastmod>2026-13-45</lastmod></url>
+  <url><loc>https://example.com/bad3.html</loc><lastmod></lastmod></url>
+  <url><loc>https://example.com/bad4.html</loc><lastmod>yesterday</lastmod><priority>high</priority></url>
+</urlset>

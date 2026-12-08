@@ -1,0 +1,381 @@
+{
+ "count": 14083,
+ "took": 168,
+ "distinct_items_count": 12880,
+ "content_types": [
+  {
+   "type": "timeseries",
+   "label": "",
+   "count": 10956
+  },
+  {
+   "type": "release",
+   "label": "",
+   "count": 1200
+  },
+  {
+   "type": "bulletin",
+   "label": "",
+   "count": 635
+  },
+  {
+   "type": "static_adhoc",
+   "label": "",
+   "count": 466
+  },
+  {
+   "type": "article",
+   "label": "",
+   "count": 273
+  },
+  {
+   "type": "dataset_landing_page",
+   "label": "",
+   "count": 216
+  },
+  {
+   "type": "static_foi",
+   "label": "",
+   "count": 130
+  },
+  {
+   "type": "article_download",
+   "label": "",
+   "count": 73
+  },
+  {
+   "type": "static_methodology",
+   "label": "",
+   "count": 54
+  },
+  {
+   "type": "static_page",
+   "label": "",
+   "count": 32
+  },
+  {
+   "type": "dataset",
+   "label": "",
+   "count": 30
+  },
+  {
+   "type": "visualisation",
+   "label": "",
+   "count": 26
+  },
+  {
+   "type": "static_methodology_download",
+   "label": "",
+   "count": 6
+  },
+  {
+   "type": "compendium_chapter",
+   "label": "",
+   "count": 5
+  },
+  {
+   "type": "compendium_landing_page",
+   "label": "",
+   "count": 2
+  },
+  {
+   "type": "static_article",
+   "label": "",
+   "count": 2
+  },
+  {
+   "type": "api_dataset_landing_page",
+   "label": "",
+   "count": 1
+  },
+  {
+   "type": "compendium_data",
+   "label": "",
+   "count": 1
+  },
+  {
+   "type": "product_page",
+   "label": "",
+   "count": 1
+  },
+  {
+   "type": "static_landing_page",
+   "label": "",
+   "count": 1
+  }
+ ],
+ "items": [
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "July 2026",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2026-08-18T23:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/july2026",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "November 2025",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2025-12-17T00:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2025",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "October 2025",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2025-11-19T00:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2025",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "April 2025",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2025-05-20T23:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "4972",
+    "1245"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/april2025",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "November 2024",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2024-12-18T00:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2024",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "July 2024",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2024-08-13T23:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "4972",
+    "1245"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/july2024",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "April 2024",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2024-05-21T23:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/april2024",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "March 2024",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2024-04-16T23:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "4972",
+    "1245"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/march2024",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "December 2023",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "release_date": "2024-01-17T00:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "1245",
+    "4972"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/december2023",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  },
+  {
+   "type": "bulletin",
+   "cdid": "",
+   "dataset_id": "",
+   "edition": "October 2023",
+   "keywords": [
+    "Economy",
+    "Retail",
+    "CPIH",
+    "CPI",
+    "indices"
+   ],
+   "meta_description": "Price indices, percentage changes and weights for the different measures of consumer price inflation.",
+   "release_date": "2023-11-15T00:00:00.000Z",
+   "summary": "Price indices, percentage changes, and weights for the different measures of consumer price inflation.",
+   "title": "Consumer price inflation, UK",
+   "topics": [
+    "4972",
+    "1245"
+   ],
+   "uri": "/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2023",
+   "highlight": {
+    "summary": "<em class=\"ons-highlight\">Price</em> indices, percentage changes, and weights for the different measures of <em class=\"ons-highlight\">consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>.",
+    "title": "<em class=\"ons-highlight\">Consumer</em> <em class=\"ons-highlight\">price</em> <em class=\"ons-highlight\">inflation</em>, UK"
+   },
+   "canonical_topic": ""
+  }
+ ],
+ "additional_suggestions": [
+  "consumer",
+  "price",
+  "inflation"
+ ]
+}

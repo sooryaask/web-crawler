@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/a.html</loc>
+    <lastmod>2026-07-08T12:00:00Z</lastmod>
+    <changefreq>Daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/b.html</loc>
+    <lastmod>2026-07-09T06:30:00+02:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://example.com/c.html</loc>
+    <lastmod>2026-07-10</lastmod>
+  </url>
+  <url>
+    <lastmod>2026-07-11</lastmod>
+  </url>
+</urlset>

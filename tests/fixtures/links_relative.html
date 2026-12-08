@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><title>Relative links</title></head>
+<body>
+<a href="article.html">Sibling relative</a>
+<a href="/absolute/path.html">Root relative</a>
+<a href="https://other.example/full">Already absolute</a>
+<a href="spam.html" rel="nofollow">Nofollow must be skipped</a>
+<a href="ugc.html" rel="ugc nofollow">Nofollow among several rels</a>
+<a href="#section">Fragment only, not a link</a>
+<a href="javascript:void(0)">Not a link</a>
+<a href="mailto:x@example.com">Not a link</a>
+<a href="article.html">Duplicate of the first</a>
+<template><a href="phantom.html">Inside a template</a></template>
+</body></html>

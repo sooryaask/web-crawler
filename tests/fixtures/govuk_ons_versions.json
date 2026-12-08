@@ -1,0 +1,206 @@
+{
+ "items": [
+  {
+   "alerts": [],
+   "collection_id": "cmdwellbeingquarterly-db828f15ada89418dd4a42b7f5f5d23ec7fcb5f8fc7715abbea8a5091fdbf3e3",
+   "dataset_id": "wellbeing-quarterly",
+   "dimensions": [
+    {
+     "label": "Time",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/yyyy-qq",
+     "id": "yyyy-qq",
+     "name": "time"
+    },
+    {
+     "label": "Geography",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/uk-only",
+     "id": "uk-only",
+     "name": "geography"
+    }
+   ],
+   "downloads": {
+    "xls": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/9.xlsx",
+     "size": "33265"
+    },
+    "csv": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/9.csv",
+     "size": "265571"
+    },
+    "csvw": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/9.csv-metadata.json",
+     "size": "2779"
+    }
+   },
+   "edition": "time-series",
+   "id": "40a87dc0-447b-4058-a715-5979c9e09474",
+   "last_updated": "2023-12-11T10:08:15.658Z",
+   "latest_changes": [],
+   "links": {
+    "dataset": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly",
+     "id": "wellbeing-quarterly"
+    },
+    "dimensions": {},
+    "edition": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series",
+     "id": "time-series"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/9"
+    }
+   },
+   "release_date": "2023-11-28T00:00:00.000Z",
+   "state": "published",
+   "usage_notes": [],
+   "version": 9,
+   "type": "v4"
+  },
+  {
+   "alerts": [],
+   "collection_id": "cmdwellbeingquarterly-aae18e9e84881f36e69834c9555fd24fc109edd854ae4167a64a11acc672d443",
+   "dataset_id": "wellbeing-quarterly",
+   "dimensions": [
+    {
+     "label": "Time",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/yyyy-qq",
+     "id": "yyyy-qq",
+     "name": "time"
+    },
+    {
+     "label": "Geography",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/uk-only",
+     "id": "uk-only",
+     "name": "geography"
+    }
+   ],
+   "downloads": {
+    "xls": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/8.xlsx",
+     "size": "36453"
+    },
+    "csv": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/8.csv",
+     "size": "261886"
+    },
+    "csvw": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/8.csv-metadata.json",
+     "size": "2759"
+    }
+   },
+   "edition": "time-series",
+   "id": "3ff9e17f-81bd-4f66-8702-bc5c5eaf8a3f",
+   "last_updated": "2023-08-15T09:21:49.752Z",
+   "latest_changes": [],
+   "links": {
+    "dataset": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly",
+     "id": "wellbeing-quarterly"
+    },
+    "dimensions": {},
+    "edition": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series",
+     "id": "time-series"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/8"
+    }
+   },
+   "release_date": "2023-08-14T00:00:00.000Z",
+   "state": "published",
+   "usage_notes": [],
+   "version": 8,
+   "type": "v4"
+  },
+  {
+   "alerts": [],
+   "collection_id": "cmdwellbeingquarterly-d521d01ae5d322d5e36e7754a92931af57dc84bb36f8f47e79fc1e66be0017c3",
+   "dataset_id": "wellbeing-quarterly",
+   "dimensions": [
+    {
+     "label": "Time",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/yyyy-qq",
+     "id": "yyyy-qq",
+     "name": "time"
+    },
+    {
+     "label": "Geography",
+     "links": {
+      "code_list": {},
+      "options": {},
+      "version": {}
+     },
+     "href": "https://api.beta.ons.gov.uk/v1/code-lists/uk-only",
+     "id": "uk-only",
+     "name": "geography"
+    }
+   ],
+   "downloads": {
+    "xls": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/7.xlsx",
+     "size": "38718"
+    },
+    "csv": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/7.csv",
+     "size": "264645"
+    },
+    "csvw": {
+     "href": "https://download.ons.gov.uk/downloads/datasets/wellbeing-quarterly/editions/time-series/versions/7.csv-metadata.json",
+     "size": "2759"
+    }
+   },
+   "edition": "time-series",
+   "id": "79bff7ee-db12-4084-bab8-2c5cc415c0e1",
+   "last_updated": "2023-05-15T08:40:36.968Z",
+   "latest_changes": [],
+   "links": {
+    "dataset": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly",
+     "id": "wellbeing-quarterly"
+    },
+    "dimensions": {},
+    "edition": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series",
+     "id": "time-series"
+    },
+    "self": {
+     "href": "https://api.beta.ons.gov.uk/v1/datasets/wellbeing-quarterly/editions/time-series/versions/7"
+    }
+   },
+   "release_date": "2023-05-12T00:00:00.000Z",
+   "state": "published",
+   "usage_notes": [],
+   "version": 7,
+   "type": "v4"
+  }
+ ],
+ "count": 9,
+ "offset": 0,
+ "limit": 20,
+ "total_count": 9
+}

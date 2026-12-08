@@ -1,0 +1,594 @@
+{
+ "took": 735,
+ "timed_out": false,
+ "_shards": {
+  "total": 50,
+  "successful": 50,
+  "skipped": 0,
+  "failed": 0
+ },
+ "hits": {
+  "total": {
+   "value": 314,
+   "relation": "eq"
+  },
+  "max_score": 18.744978,
+  "hits": [
+   {
+    "_index": "edgar_file",
+    "_id": "0000723125-25-000028:ex1033-nydfaamendmentno2.htm",
+    "_score": 18.744978,
+    "_source": {
+     "ciks": [
+      "0000723125"
+     ],
+     "period_ending": "2025-08-28",
+     "file_num": [
+      "001-10658"
+     ],
+     "display_names": [
+      "MICRON TECHNOLOGY INC  (MU)  (CIK 0000723125)"
+     ],
+     "xsl": null,
+     "sequence": "3",
+     "root_forms": [
+      "10-K"
+     ],
+     "file_date": "2025-10-03",
+     "biz_states": [
+      "ID"
+     ],
+     "sics": [
+      "3674"
+     ],
+     "form": "10-K",
+     "adsh": "0000723125-25-000028",
+     "film_num": [
+      "251373321"
+     ],
+     "biz_locations": [
+      "Boise, ID"
+     ],
+     "file_type": "EX-10.33",
+     "file_description": "EX-10.33 AMENDMENT NO.2 TO DIRECT FUNDING AGREEMENT (NY)",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0000723125-25-000028:ex1032-iddfaamendmentno2.htm",
+    "_score": 17.51896,
+    "_source": {
+     "ciks": [
+      "0000723125"
+     ],
+     "period_ending": "2025-08-28",
+     "file_num": [
+      "001-10658"
+     ],
+     "display_names": [
+      "MICRON TECHNOLOGY INC  (MU)  (CIK 0000723125)"
+     ],
+     "xsl": null,
+     "sequence": "2",
+     "root_forms": [
+      "10-K"
+     ],
+     "file_date": "2025-10-03",
+     "biz_states": [
+      "ID"
+     ],
+     "sics": [
+      "3674"
+     ],
+     "form": "10-K",
+     "adsh": "0000723125-25-000028",
+     "film_num": [
+      "251373321"
+     ],
+     "biz_locations": [
+      "Boise, ID"
+     ],
+     "file_type": "EX-10.32",
+     "file_description": "EX-10.32 AMENDMENT NO.2 TO DIRECT FUNDING AGREEMENT (ID)",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001493152-26-051385:form10-q.htm",
+    "_score": 17.460365,
+    "_source": {
+     "ciks": [
+      "0001518461"
+     ],
+     "period_ending": "2026-09-30",
+     "file_num": [
+      "001-40069"
+     ],
+     "display_names": [
+      "AmpliTech Group, Inc.  (AMPG, AMPGZ)  (CIK 0001518461)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2026-11-12",
+     "biz_states": [
+      "NY"
+     ],
+     "sics": [
+      "3669"
+     ],
+     "form": "10-Q",
+     "adsh": "0001493152-26-051385",
+     "film_num": [
+      "261546848"
+     ],
+     "biz_locations": [
+      "Hauppauge, NY"
+     ],
+     "file_type": "10-Q",
+     "ma_i_individual": null,
+     "file_description": "10-Q",
+     "inc_states": [
+      "NV"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001654954-21-008800:daio_10q.htm",
+    "_score": 15.164415,
+    "_source": {
+     "ciks": [
+      "0000351998"
+     ],
+     "period_ending": "2021-06-30",
+     "file_num": [
+      "000-10394"
+     ],
+     "display_names": [
+      "DATA I/O CORP  (DAIO)  (CIK 0000351998)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2021-08-12",
+     "biz_states": [
+      "WA"
+     ],
+     "sics": [
+      "3825"
+     ],
+     "form": "10-Q",
+     "adsh": "0001654954-21-008800",
+     "film_num": [
+      "211166118"
+     ],
+     "biz_locations": [
+      "Redmond, WA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "QUARTERLY REPORT",
+     "inc_states": [
+      "WA"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001654954-21-012098:daio_10q.htm",
+    "_score": 14.53922,
+    "_source": {
+     "ciks": [
+      "0000351998"
+     ],
+     "period_ending": "2021-09-30",
+     "file_num": [
+      "000-10394"
+     ],
+     "display_names": [
+      "DATA I/O CORP  (DAIO)  (CIK 0000351998)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2021-11-12",
+     "biz_states": [
+      "WA"
+     ],
+     "sics": [
+      "3825"
+     ],
+     "form": "10-Q",
+     "adsh": "0001654954-21-012098",
+     "film_num": [
+      "211404877"
+     ],
+     "biz_locations": [
+      "Redmond, WA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "QUARTERLY REPORT",
+     "inc_states": [
+      "WA"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001628280-25-024233:krt-20250331.htm",
+    "_score": 14.0935545,
+    "_source": {
+     "ciks": [
+      "0001758021"
+     ],
+     "period_ending": "2025-03-31",
+     "file_num": [
+      "001-40336"
+     ],
+     "display_names": [
+      "Karat Packaging Inc.  (KRT)  (CIK 0001758021)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2025-05-09",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "3089"
+     ],
+     "form": "10-Q",
+     "adsh": "0001628280-25-024233",
+     "film_num": [
+      "25930257"
+     ],
+     "biz_locations": [
+      "Chino, CA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001628280-25-039187:krt-20250630.htm",
+    "_score": 13.342601,
+    "_source": {
+     "ciks": [
+      "0001758021"
+     ],
+     "period_ending": "2025-06-30",
+     "file_num": [
+      "001-40336"
+     ],
+     "display_names": [
+      "Karat Packaging Inc.  (KRT)  (CIK 0001758021)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2025-08-08",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "3089"
+     ],
+     "form": "10-Q",
+     "adsh": "0001628280-25-039187",
+     "film_num": [
+      "251197264"
+     ],
+     "biz_locations": [
+      "Chino, CA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001758021-25-000009:krt-20250930.htm",
+    "_score": 12.798579,
+    "_source": {
+     "ciks": [
+      "0001758021"
+     ],
+     "period_ending": "2025-09-30",
+     "file_num": [
+      "001-40336"
+     ],
+     "display_names": [
+      "Karat Packaging Inc.  (KRT)  (CIK 0001758021)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2025-11-07",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "3089"
+     ],
+     "form": "10-Q",
+     "adsh": "0001758021-25-000009",
+     "film_num": [
+      "251461728"
+     ],
+     "biz_locations": [
+      "Chino, CA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001493152-26-023146:form10-q.htm",
+    "_score": 11.584855,
+    "_source": {
+     "ciks": [
+      "0001449349"
+     ],
+     "period_ending": "2026-03-31",
+     "file_num": [
+      "000-53497"
+     ],
+     "display_names": [
+      "VIVOS INC  (RDGL)  (CIK 0001449349)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2026-05-14",
+     "biz_states": [
+      "WA"
+     ],
+     "sics": [
+      "3841"
+     ],
+     "form": "10-Q",
+     "adsh": "0001493152-26-023146",
+     "film_num": [
+      "26979931"
+     ],
+     "biz_locations": [
+      "Richland, WA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001437749-26-017048:govx20260331_10q.htm",
+    "_score": 10.705073,
+    "_source": {
+     "ciks": [
+      "0000832489"
+     ],
+     "period_ending": "2026-03-31",
+     "file_num": [
+      "001-39563"
+     ],
+     "display_names": [
+      "GeoVax Labs, Inc.  (GOVX)  (CIK 0000832489)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2026-05-14",
+     "biz_states": [
+      "GA"
+     ],
+     "sics": [
+      "2834"
+     ],
+     "form": "10-Q",
+     "adsh": "0001437749-26-017048",
+     "film_num": [
+      "26978873"
+     ],
+     "biz_locations": [
+      "Smyrna, GA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "FORM 10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001437749-25-023651:govx20250630_10q.htm",
+    "_score": 10.672691,
+    "_source": {
+     "ciks": [
+      "0000832489"
+     ],
+     "period_ending": "2025-06-30",
+     "file_num": [
+      "001-39563"
+     ],
+     "display_names": [
+      "GeoVax Labs, Inc.  (GOVX, GOVXW)  (CIK 0000832489)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2025-07-28",
+     "biz_states": [
+      "GA"
+     ],
+     "sics": [
+      "2834"
+     ],
+     "form": "10-Q",
+     "adsh": "0001437749-25-023651",
+     "film_num": [
+      "251155724"
+     ],
+     "biz_locations": [
+      "Smyrna, GA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "FORM 10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001365916-23-000060:amrs-20230331.htm",
+    "_score": 10.225592,
+    "_source": {
+     "ciks": [
+      "0001365916"
+     ],
+     "period_ending": "2023-03-31",
+     "file_num": [
+      "001-34885"
+     ],
+     "display_names": [
+      "AMYRIS, INC.  (CIK 0001365916)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2023-05-10",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "2860"
+     ],
+     "form": "10-Q",
+     "adsh": "0001365916-23-000060",
+     "film_num": [
+      "23903614"
+     ],
+     "biz_locations": [
+      "Emeryville, CA"
+     ],
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "inc_states": [
+      "DE"
+     ],
+     "items": []
+    }
+   }
+  ]
+ },
+ "query": {
+  "_source": {
+   "exclude": [
+    "doc_text"
+   ]
+  },
+  "query": {
+   "bool": {
+    "must": [
+     {
+      "match_phrase": {
+       "doc_text": "supply chain resilience"
+      }
+     }
+    ],
+    "must_not": [],
+    "should": [],
+    "filter": [
+     {
+      "terms": {
+       "root_forms": [
+        "10-K",
+        "10-Q"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "from": 0,
+  "size": 100,
+  "aggregations": {
+   "form_filter": {
+    "terms": {
+     "field": "root_forms",
+     "size": 30
+    }
+   },
+   "entity_filter": {
+    "terms": {
+     "field": "display_names.raw",
+     "size": 30
+    }
+   },
+   "sic_filter": {
+    "terms": {
+     "field": "sics",
+     "size": 30
+    }
+   },
+   "biz_states_filter": {
+    "terms": {
+     "field": "biz_states",
+     "size": 30
+    }
+   }
+  }
+ }
+}

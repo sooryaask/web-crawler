@@ -1,0 +1,295 @@
+{
+ "analytics_identifier": null,
+ "base_path": "/vat-rates",
+ "content_id": "f838c22a-b2aa-49be-bd95-153f593293a3",
+ "description": "Current VAT rates - standard 20% and rates for reduced rate and zero-rated items",
+ "details": {
+  "body": "\n<div class=\"highlight-answer\">\n<p>The standard VAT rate is <em>20%</em></p>\n</div>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>This guide is also available <a href=\"/cyfraddau-taw\">in Welsh (Cymraeg)</a>.</p>\n</div>\n\n<h2 id=\"vat-rates-for-goods-and-services\">\n<abbr title=\"Value Added Tax\">VAT</abbr> rates for goods and services</h2>\n\n<table>\n  <thead>\n    <tr>\n      <td></td>\n      <th scope=\"col\">% of <abbr title=\"Value Added Tax\">VAT</abbr>\n</th>\n      <th scope=\"col\">What the rate applies to</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\">Standard rate</th>\n      <td>20%</td>\n      <td>Most goods and services</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Reduced rate</th>\n      <td>5%</td>\n      <td>Some goods and services, for example, children\u2019s car seats and home energy</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Zero rate</th>\n      <td>0%</td>\n      <td>Zero-rated goods and services, for example,  most food and children\u2019s clothes</td>\n    </tr>\n  </tbody>\n</table>\n\n<p>The standard rate of <abbr title=\"Value Added Tax\">VAT</abbr> increased to 20% on 4 January 2011 (from 17.5%).</p>\n\n<p>Some things are exempt from <abbr title=\"Value Added Tax\">VAT</abbr>, such as postage stamps, financial and property transactions.</p>\n\n<p>The <a href=\"/vat-businesses/vat-rates\"><abbr title=\"Value Added Tax\">VAT</abbr> rate businesses charge</a> depends on their goods and services.</p>\n\n<p>Check the <a href=\"https://www.gov.uk/rates-of-vat-on-different-goods-and-services\">rates of <abbr title=\"Value Added Tax\">VAT</abbr></a> on different goods and services.</p>\n\n",
+  "external_related_links": []
+ },
+ "document_type": "answer",
+ "first_published_at": "2011-09-12T16:43:03+01:00",
+ "links": {
+  "available_translations": [
+   {
+    "api_path": "/api/content/vat-rates",
+    "api_url": "https://www.gov.uk/api/content/vat-rates",
+    "base_path": "/vat-rates",
+    "content_id": "f838c22a-b2aa-49be-bd95-153f593293a3",
+    "document_type": "answer",
+    "links": {},
+    "locale": "en",
+    "public_updated_at": "2014-12-12T14:55:23Z",
+    "schema_name": "answer",
+    "title": "VAT rates",
+    "web_url": "https://www.gov.uk/vat-rates",
+    "withdrawn": false
+   }
+  ],
+  "mainstream_browse_pages": [
+   {
+    "api_path": "/api/content/browse/tax/vat",
+    "api_url": "https://www.gov.uk/api/content/browse/tax/vat",
+    "base_path": "/browse/tax/vat",
+    "content_id": "895d337a-fa68-4c83-ab79-1c08016afe87",
+    "description": "Includes online returns, rates, charging and record keeping",
+    "document_type": "mainstream_browse_page",
+    "links": {},
+    "locale": "en",
+    "public_updated_at": "2023-03-08T14:50:05Z",
+    "schema_name": "mainstream_browse_page",
+    "title": "VAT",
+    "web_url": "https://www.gov.uk/browse/tax/vat",
+    "withdrawn": false
+   }
+  ],
+  "ordered_related_items": [
+   {
+    "api_path": "/api/content/tax-on-shopping",
+    "api_url": "https://www.gov.uk/api/content/tax-on-shopping",
+    "base_path": "/tax-on-shopping",
+    "content_id": "ca839010-1a5e-4049-93b5-577a40286701",
+    "document_type": "guide",
+    "links": {
+     "mainstream_browse_pages": [
+      {
+       "api_path": "/api/content/browse/tax/vat",
+       "api_url": "https://www.gov.uk/api/content/browse/tax/vat",
+       "base_path": "/browse/tax/vat",
+       "content_id": "895d337a-fa68-4c83-ab79-1c08016afe87",
+       "description": "Includes online returns, rates, charging and record keeping",
+       "document_type": "mainstream_browse_page",
+       "links": {
+        "parent": [
+         {
+          "api_path": "/api/content/browse/tax",
+          "api_url": "https://www.gov.uk/api/content/browse/tax",
+          "base_path": "/browse/tax",
+          "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+          "description": "Includes debt and Self Assessment",
+          "document_type": "mainstream_browse_page",
+          "links": {},
+          "locale": "en",
+          "public_updated_at": "2021-04-27T12:24:51Z",
+          "schema_name": "mainstream_browse_page",
+          "title": "Money and tax",
+          "web_url": "https://www.gov.uk/browse/tax",
+          "withdrawn": false
+         }
+        ]
+       },
+       "locale": "en",
+       "public_updated_at": "2023-03-08T14:50:05Z",
+       "schema_name": "mainstream_browse_page",
+       "title": "VAT",
+       "web_url": "https://www.gov.uk/browse/tax/vat",
+       "withdrawn": false
+      }
+     ]
+    },
+    "locale": "en",
+    "public_updated_at": "2024-10-30T17:30:03Z",
+    "schema_name": "guide",
+    "title": "Tax on shopping and services",
+    "web_url": "https://www.gov.uk/tax-on-shopping",
+    "withdrawn": false
+   }
+  ],
+  "organisations": [
+   {
+    "analytics_identifier": "D25",
+    "api_path": "/api/content/government/organisations/hm-revenue-customs",
+    "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+    "base_path": "/government/organisations/hm-revenue-customs",
+    "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+    "details": {
+     "acronym": "HMRC",
+     "brand": "hm-revenue-customs",
+     "default_news_image": {
+      "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+      "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+     },
+     "logo": {
+      "crest": "hmrc",
+      "formatted_title": "HM Revenue<br/>&amp; Customs"
+     },
+     "organisation_govuk_status": {
+      "status": "live",
+      "updated_at": null,
+      "url": null
+     }
+    },
+    "document_type": "organisation",
+    "links": {},
+    "locale": "en",
+    "schema_name": "organisation",
+    "title": "HM Revenue & Customs",
+    "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+    "withdrawn": false
+   }
+  ],
+  "parent": [
+   {
+    "api_path": "/api/content/browse/tax/vat",
+    "api_url": "https://www.gov.uk/api/content/browse/tax/vat",
+    "base_path": "/browse/tax/vat",
+    "content_id": "895d337a-fa68-4c83-ab79-1c08016afe87",
+    "description": "Includes online returns, rates, charging and record keeping",
+    "document_type": "mainstream_browse_page",
+    "links": {
+     "parent": [
+      {
+       "api_path": "/api/content/browse/tax",
+       "api_url": "https://www.gov.uk/api/content/browse/tax",
+       "base_path": "/browse/tax",
+       "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+       "description": "Includes debt and Self Assessment",
+       "document_type": "mainstream_browse_page",
+       "links": {},
+       "locale": "en",
+       "public_updated_at": "2021-04-27T12:24:51Z",
+       "schema_name": "mainstream_browse_page",
+       "title": "Money and tax",
+       "web_url": "https://www.gov.uk/browse/tax",
+       "withdrawn": false
+      }
+     ]
+    },
+    "locale": "en",
+    "public_updated_at": "2023-03-08T14:50:05Z",
+    "schema_name": "mainstream_browse_page",
+    "title": "VAT",
+    "web_url": "https://www.gov.uk/browse/tax/vat",
+    "withdrawn": false
+   }
+  ],
+  "primary_publishing_organisation": [
+   {
+    "analytics_identifier": "OT1056",
+    "api_path": "/api/content/government/organisations/government-digital-service",
+    "api_url": "https://www.gov.uk/api/content/government/organisations/government-digital-service",
+    "base_path": "/government/organisations/government-digital-service",
+    "content_id": "af07d5a5-df63-4ddc-9383-6a666845ebe9",
+    "details": {
+     "acronym": "GDS",
+     "brand": "government-digital-service",
+     "default_news_image": null,
+     "logo": {
+      "crest": "gds",
+      "formatted_title": "Government<br/>Digital Service"
+     },
+     "organisation_govuk_status": {
+      "status": "live",
+      "updated_at": null,
+      "url": null
+     }
+    },
+    "document_type": "organisation",
+    "links": {},
+    "locale": "en",
+    "schema_name": "organisation",
+    "title": "Government Digital Service",
+    "web_url": "https://www.gov.uk/government/organisations/government-digital-service",
+    "withdrawn": false
+   }
+  ],
+  "taxons": [
+   {
+    "api_path": "/api/content/money/vat",
+    "api_url": "https://www.gov.uk/api/content/money/vat",
+    "base_path": "/money/vat",
+    "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+    "details": {
+     "internal_name": "VAT [T] (level 3, money)",
+     "notes_for_editors": "",
+     "visible_to_departmental_editors": false
+    },
+    "document_type": "taxon",
+    "links": {
+     "parent_taxons": [
+      {
+       "api_path": "/api/content/money/business-tax",
+       "api_url": "https://www.gov.uk/api/content/money/business-tax",
+       "base_path": "/money/business-tax",
+       "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+       "details": {
+        "internal_name": "Business tax [T] (level 2, money)",
+        "notes_for_editors": "",
+        "visible_to_departmental_editors": false
+       },
+       "document_type": "taxon",
+       "links": {
+        "parent_taxons": [
+         {
+          "api_path": "/api/content/money",
+          "api_url": "https://www.gov.uk/api/content/money",
+          "base_path": "/money",
+          "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+          "description": "",
+          "details": {
+           "internal_name": "Money",
+           "notes_for_editors": "",
+           "visible_to_departmental_editors": true
+          },
+          "document_type": "taxon",
+          "links": {
+           "root_taxon": [
+            {
+             "api_path": "/api/content/",
+             "api_url": "https://www.gov.uk/api/content/",
+             "base_path": "/",
+             "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+             "document_type": "homepage",
+             "links": {},
+             "locale": "en",
+             "public_updated_at": "2026-02-18T13:00:23Z",
+             "schema_name": "homepage",
+             "title": "GOV.UK homepage",
+             "web_url": "https://www.gov.uk/",
+             "withdrawn": false
+            }
+           ]
+          },
+          "locale": "en",
+          "phase": "live",
+          "public_updated_at": "2018-09-16T20:35:25Z",
+          "schema_name": "taxon",
+          "title": "Money",
+          "web_url": "https://www.gov.uk/money",
+          "withdrawn": false
+         }
+        ]
+       },
+       "locale": "en",
+       "phase": "live",
+       "public_updated_at": "2018-09-05T16:19:49Z",
+       "schema_name": "taxon",
+       "title": "Business tax",
+       "web_url": "https://www.gov.uk/money/business-tax",
+       "withdrawn": false
+      }
+     ]
+    },
+    "locale": "en",
+    "phase": "live",
+    "public_updated_at": "2018-09-05T16:19:52Z",
+    "schema_name": "taxon",
+    "title": "VAT",
+    "web_url": "https://www.gov.uk/money/vat",
+    "withdrawn": false
+   }
+  ]
+ },
+ "locale": "en",
+ "phase": "live",
+ "public_updated_at": "2014-12-12T14:55:23+00:00",
+ "publishing_app": "publisher",
+ "publishing_request_id": "21-1747404141.451-10.13.22.185-8506",
+ "publishing_scheduled_at": null,
+ "rendering_app": "frontend",
+ "scheduled_publishing_delay_seconds": null,
+ "schema_name": "answer",
+ "title": "VAT rates",
+ "updated_at": "2026-09-30T10:35:19+01:00",
+ "withdrawn_notice": {}
+}

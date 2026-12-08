@@ -1,0 +1,438 @@
+{
+ "results": [
+  {
+   "title": "Defence inflation estimates: index",
+   "link": "/government/collections/defence-inflation-estimates-index",
+   "description": "These statistic estimates capture inflation in the mix of goods, labour and services bought each year by defence.",
+   "public_timestamp": "2017-08-31T09:05:37Z",
+   "content_store_document_type": "document_collection",
+   "organisations": [
+    {
+     "organisation_type": "ministerial_department",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "MOD",
+     "content_id": "d994e55c-48c9-4795-b872-58d8ec98af12",
+     "link": "/government/organisations/ministry-of-defence",
+     "parent_organisations": [],
+     "superseded_organisations": [
+      "service-children-s-education"
+     ],
+     "analytics_identifier": "D17",
+     "title": "Ministry of Defence",
+     "organisation_crest": "mod",
+     "organisation_brand": "ministry-of-defence",
+     "child_organisations": [
+      "defence-science-and-technology-laboratory",
+      "defence-support-group",
+      "service-children-s-education",
+      "service-personnel-and-veterans-agency",
+      "uk-hydrographic-office",
+      "royal-naval-museum",
+      "national-army-museum",
+      "royal-air-force-museum",
+      "royal-marines-museum",
+      "fleet-air-arm-museum",
+      "advisory-committee-on-conscientious-objectors",
+      "central-advisory-committee-on-pensions-and-compensation",
+      "defence-nuclear-safety-committee",
+      "defence-scientific-advisory-council",
+      "national-employer-advisory-board",
+      "nuclear-research-advisory-council",
+      "oil-and-pipelines-agency",
+      "science-advisory-committee-on-the-medical-implications-of-less-lethal-weapons",
+      "veterans-advisory-and-pensions-committees-x13",
+      "service-complaints-commissioner",
+      "defence-academy",
+      "service-prosecuting-authority",
+      "defence-press-and-broadcasting-advisory-committee",
+      "royal-navy-submarine-museum",
+      "defence-sixth-form-college",
+      "review-board-for-government-contracts",
+      "advisory-group-on-military-medicine",
+      "armed-forces-pay-review-body",
+      "defence-equipment-and-support",
+      "defence-infrastructure-organisation",
+      "joint-forces-command",
+      "kings-harbour-master",
+      "independent-medical-expert-group",
+      "reserve-forces-and-cadets-associations",
+      "military-aviation-authority",
+      "veterans-uk",
+      "single-source-regulations-office",
+      "united-kingdom-reserve-forces-association",
+      "defence-and-security-media-advisory-committee",
+      "service-complaints-ombudsman",
+      "defence-safety-authority",
+      "central-advisory-committee-on-compensation",
+      "defence-nuclear-organisation",
+      "jhub-defence-innovation",
+      "defence-and-security-accelerator",
+      "strategic-command",
+      "armed-forces-covenant-fund-trust",
+      "submarine-delivery-agency",
+      "atomic-weapons-establishment",
+      "national-cyber-force",
+      "sheffield-forgemasters-international-ltd",
+      "national-space-operations-centre",
+      "office-for-veterans-affairs",
+      "awe-nuclear-security-technologies",
+      "cyber-and-specialist-operations-command",
+      "uk-defence-innovation",
+      "nuclear-research-advisory-committee",
+      "defence-nuclear-enterprise",
+      "armed-forces-commissioner",
+      "joint-maritime-security-centre",
+      "national-armaments"
+     ],
+     "logo_formatted_title": "Ministry<br/>of Defence",
+     "slug": "ministry-of-defence",
+     "public_timestamp": "2025-09-10T13:29:24Z"
+    }
+   ],
+   "format": "document_collection",
+   "index": "govuk",
+   "es_score": 0.14637367,
+   "_id": "/government/collections/defence-inflation-estimates-index",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Measures of inflation",
+   "link": "/government/news/measures-of-inflation",
+   "description": "Latest blog by  GAD in which we look at measures of price inflation, at how inflation was affected during the pandemic, as well as the RPI consultation conclusion.",
+   "public_timestamp": "2021-08-24T13:35:14Z",
+   "content_store_document_type": "news_story",
+   "organisations": [
+    {
+     "organisation_type": "non_ministerial_department",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "GAD",
+     "content_id": "02e01dc9-a4c4-46d9-b496-a618c89afe62",
+     "link": "/government/organisations/government-actuarys-department",
+     "parent_organisations": [
+      "hm-treasury"
+     ],
+     "superseded_organisations": [],
+     "analytics_identifier": "D103",
+     "title": "Government Actuary's Department",
+     "organisation_crest": "single-identity",
+     "organisation_brand": "hm-treasury",
+     "child_organisations": [],
+     "logo_formatted_title": "Government <br/>Actuary&#39;s <br/>Department",
+     "slug": "government-actuarys-department",
+     "public_timestamp": "2024-11-26T11:49:21Z"
+    }
+   ],
+   "format": "news_story",
+   "index": "govuk",
+   "es_score": 0.06813149,
+   "_id": "/government/news/measures-of-inflation",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Japan: corporate inflation expectations",
+   "link": "/government/publications/japan-economy-corporate-inflation-expectations-unchanged",
+   "description": "Report on corporate inflation expectations with no change in companies\u2019 outlook on inflation.",
+   "public_timestamp": "2014-07-02T23:00:00Z",
+   "content_store_document_type": "research",
+   "organisations": [
+    {
+     "organisation_type": "ministerial_department",
+     "closed_at": "2020-09-02T00:00:00.000+01:00",
+     "organisation_state": "closed",
+     "superseding_organisations": [
+      "foreign-commonwealth-development-office"
+     ],
+     "acronym": "FCO",
+     "content_id": "9adfc4ed-9f6c-4976-a6d8-18d34356367c",
+     "link": "/government/organisations/foreign-commonwealth-office",
+     "parent_organisations": [],
+     "superseded_organisations": [],
+     "analytics_identifier": "D13",
+     "title": "Foreign & Commonwealth Office",
+     "organisation_crest": "single-identity",
+     "organisation_closed_state": "replaced",
+     "organisation_brand": "foreign-commonwealth-office",
+     "child_organisations": [
+      "fco-services"
+     ],
+     "logo_formatted_title": "Foreign &amp;<br/>Commonwealth <br/>Office",
+     "slug": "foreign-commonwealth-office",
+     "public_timestamp": "2021-08-26T07:35:28Z"
+    }
+   ],
+   "format": "research",
+   "index": "govuk",
+   "es_score": 0.06717439,
+   "_id": "/government/publications/japan-economy-corporate-inflation-expectations-unchanged",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Guidance on inflation",
+   "link": "/government/publications/guidance-on-inflation",
+   "description": "The SSRO has published new guidance on the topic of inflation relating to allowable costs, profit, and reporting.",
+   "public_timestamp": "2023-03-07T15:54:00Z",
+   "content_store_document_type": "guidance",
+   "organisations": [
+    {
+     "organisation_type": "executive_ndpb",
+     "organisation_state": "exempt",
+     "logo_url": "https://assets.publishing.service.gov.uk/media/6915c2c5eba5bda2026fc8fc/edited-photo.png",
+     "superseding_organisations": [],
+     "acronym": "SSRO",
+     "content_id": "29fe29c8-e6d3-4c61-abb1-bdd13e23b48d",
+     "link": "/government/organisations/single-source-regulations-office",
+     "parent_organisations": [
+      "ministry-of-defence"
+     ],
+     "superseded_organisations": [
+      "review-board-for-government-contracts"
+     ],
+     "analytics_identifier": "PB1093",
+     "title": "Single Source Regulations Office",
+     "organisation_crest": "custom",
+     "organisation_brand": "ministry-of-defence",
+     "child_organisations": [],
+     "logo_formatted_title": "Single Source Regulations Office",
+     "slug": "single-source-regulations-office",
+     "public_timestamp": "2025-11-13T11:41:34Z"
+    }
+   ],
+   "format": "guidance",
+   "index": "govuk",
+   "es_score": 0.065043,
+   "_id": "/government/publications/guidance-on-inflation",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Measuring price inflation",
+   "link": "/government/publications/measuring-price-inflation",
+   "description": "This article explains the main price inflation indices currently in use and the differences between them.",
+   "public_timestamp": "2017-03-06T14:43:28Z",
+   "content_store_document_type": "research",
+   "organisations": [
+    {
+     "organisation_type": "non_ministerial_department",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "GAD",
+     "content_id": "02e01dc9-a4c4-46d9-b496-a618c89afe62",
+     "link": "/government/organisations/government-actuarys-department",
+     "parent_organisations": [
+      "hm-treasury"
+     ],
+     "superseded_organisations": [],
+     "analytics_identifier": "D103",
+     "title": "Government Actuary's Department",
+     "organisation_crest": "single-identity",
+     "organisation_brand": "hm-treasury",
+     "child_organisations": [],
+     "logo_formatted_title": "Government <br/>Actuary&#39;s <br/>Department",
+     "slug": "government-actuarys-department",
+     "public_timestamp": "2024-11-26T11:49:21Z"
+    }
+   ],
+   "format": "research",
+   "index": "govuk",
+   "es_score": 0.062772475,
+   "_id": "/government/publications/measuring-price-inflation",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Japan: analysis of latest inflation figures",
+   "link": "/government/publications/japan-economy-march-cpi-unchanged-but-vat-rises-start-to-feed-through-in-april-april-2014",
+   "description": "Report on Inflation, which remains unchanged in March at 1.6%.",
+   "public_timestamp": "2014-05-06T14:14:00Z",
+   "content_store_document_type": "research",
+   "organisations": [
+    {
+     "organisation_type": "ministerial_department",
+     "closed_at": "2020-09-02T00:00:00.000+01:00",
+     "organisation_state": "closed",
+     "superseding_organisations": [
+      "foreign-commonwealth-development-office"
+     ],
+     "acronym": "FCO",
+     "content_id": "9adfc4ed-9f6c-4976-a6d8-18d34356367c",
+     "link": "/government/organisations/foreign-commonwealth-office",
+     "parent_organisations": [],
+     "superseded_organisations": [],
+     "analytics_identifier": "D13",
+     "title": "Foreign & Commonwealth Office",
+     "organisation_crest": "single-identity",
+     "organisation_closed_state": "replaced",
+     "organisation_brand": "foreign-commonwealth-office",
+     "child_organisations": [
+      "fco-services"
+     ],
+     "logo_formatted_title": "Foreign &amp;<br/>Commonwealth <br/>Office",
+     "slug": "foreign-commonwealth-office",
+     "public_timestamp": "2021-08-26T07:35:28Z"
+    }
+   ],
+   "format": "research",
+   "index": "govuk",
+   "es_score": 0.060821123,
+   "_id": "/government/publications/japan-economy-march-cpi-unchanged-but-vat-rises-start-to-feed-through-in-april-april-2014",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Inflatable lifejackets: UK21/L006",
+   "link": "/marine-equipment-approved-recommendations/inflatable-lifejackets-uk21-slash-l006",
+   "description": "Adopted EU recommendation LSA-013. UK approved recommendation on the approval of inflatable lifejackets.",
+   "public_timestamp": "2023-07-18T11:39:44Z",
+   "content_store_document_type": "marine_equipment_approved_recommendation",
+   "organisations": [
+    {
+     "organisation_type": "executive_agency",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "MCA",
+     "content_id": "23a24aa8-1711-42b6-bf6b-47af0f230295",
+     "link": "/government/organisations/maritime-and-coastguard-agency",
+     "parent_organisations": [
+      "department-for-transport"
+     ],
+     "superseded_organisations": [],
+     "analytics_identifier": "EA78",
+     "title": "Maritime and Coastguard Agency",
+     "organisation_crest": "single-identity",
+     "organisation_brand": "department-for-transport",
+     "child_organisations": [],
+     "logo_formatted_title": "Maritime &amp;<br/>Coastguard <br/>Agency",
+     "slug": "maritime-and-coastguard-agency",
+     "public_timestamp": "2026-12-03T14:16:23Z"
+    }
+   ],
+   "format": "marine_equipment_approved_recommendation",
+   "index": "govuk",
+   "es_score": 0.060617313,
+   "_id": "/marine-equipment-approved-recommendations/inflatable-lifejackets-uk21-slash-l006",
+   "elasticsearch_type": "marine_equipment_approved_recommendation",
+   "document_type": "marine_equipment_approved_recommendation"
+  },
+  {
+   "title": "Inflatable migrant boat report published",
+   "link": "/government/news/inflatable-migrant-boat-report-published",
+   "description": "Flooding and partial sinking of an inflatable boat in the Dover Strait with at least 27 lives lost.",
+   "public_timestamp": "2023-11-09T00:01:04Z",
+   "content_store_document_type": "news_story",
+   "organisations": [
+    {
+     "organisation_type": "other",
+     "organisation_state": "live",
+     "logo_url": "https://assets.publishing.service.gov.uk/media/632aebfcd3bf7f75c44c97b8/MAIB.png",
+     "superseding_organisations": [],
+     "acronym": "MAIB",
+     "content_id": "9c66b9a3-1e6a-48e8-974d-2a5635f84679",
+     "link": "/government/organisations/marine-accident-investigation-branch",
+     "parent_organisations": [
+      "department-for-transport"
+     ],
+     "superseded_organisations": [],
+     "analytics_identifier": "PC472",
+     "title": "Marine Accident Investigation Branch",
+     "organisation_crest": "custom",
+     "organisation_brand": "department-for-transport",
+     "child_organisations": [],
+     "logo_formatted_title": "Marine Accident<br/>Investigation Branch",
+     "slug": "marine-accident-investigation-branch",
+     "public_timestamp": "2024-09-19T09:07:04Z"
+    }
+   ],
+   "format": "news_story",
+   "index": "govuk",
+   "es_score": 0.057785757,
+   "_id": "/government/news/inflatable-migrant-boat-report-published",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "title": "Product Recall: Inflatable Baby Roller (2108-0436)",
+   "link": "/product-safety-alerts-reports-recalls/product-recall-inflatable-baby-roller-2108-0436",
+   "description": "Product recall for inflatable toys presenting a chemical risk. ",
+   "public_timestamp": "2022-03-26T23:14:28Z",
+   "content_store_document_type": "product_safety_alert_report_recall",
+   "organisations": [
+    {
+     "organisation_type": "sub_organisation",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "",
+     "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+     "link": "/government/organisations/office-for-product-safety-and-standards",
+     "parent_organisations": [
+      "department-for-business-innovation-science-and-trade"
+     ],
+     "superseded_organisations": [
+      "regulatory-delivery"
+     ],
+     "analytics_identifier": "OT1246",
+     "title": "Office for Product Safety and Standards",
+     "organisation_crest": "dbt",
+     "organisation_brand": "uk-trade-investment",
+     "child_organisations": [],
+     "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+     "slug": "office-for-product-safety-and-standards",
+     "public_timestamp": "2026-10-14T10:11:34Z"
+    }
+   ],
+   "format": "product_safety_alert_report_recall",
+   "index": "govuk",
+   "es_score": 0.05660979,
+   "_id": "/product-safety-alerts-reports-recalls/product-recall-inflatable-baby-roller-2108-0436",
+   "elasticsearch_type": "product_safety_alert_report_recall",
+   "document_type": "product_safety_alert_report_recall"
+  },
+  {
+   "title": "Product Safety Report: Crayon Inflatable (2508-0096)",
+   "link": "/product-safety-alerts-reports-recalls/product-safety-report-crayon-inflatable-2508-0096",
+   "description": "Product Safety Report for Crayon Inflatable presenting a serious risk of asphyxiation. ",
+   "public_timestamp": "2025-09-16T10:06:26Z",
+   "content_store_document_type": "product_safety_alert_report_recall",
+   "organisations": [
+    {
+     "organisation_type": "sub_organisation",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "",
+     "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+     "link": "/government/organisations/office-for-product-safety-and-standards",
+     "parent_organisations": [
+      "department-for-business-innovation-science-and-trade"
+     ],
+     "superseded_organisations": [
+      "regulatory-delivery"
+     ],
+     "analytics_identifier": "OT1246",
+     "title": "Office for Product Safety and Standards",
+     "organisation_crest": "dbt",
+     "organisation_brand": "uk-trade-investment",
+     "child_organisations": [],
+     "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+     "slug": "office-for-product-safety-and-standards",
+     "public_timestamp": "2026-10-14T10:11:34Z"
+    }
+   ],
+   "format": "product_safety_alert_report_recall",
+   "index": "govuk",
+   "es_score": 0.05493496,
+   "_id": "/product-safety-alerts-reports-recalls/product-safety-report-crayon-inflatable-2508-0096",
+   "elasticsearch_type": "product_safety_alert_report_recall",
+   "document_type": "product_safety_alert_report_recall"
+  }
+ ],
+ "total": 8775,
+ "start": 0,
+ "aggregates": {},
+ "suggested_queries": [],
+ "suggested_autocomplete": [],
+ "es_cluster": "A"
+}
