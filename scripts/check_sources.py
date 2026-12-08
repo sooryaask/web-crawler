@@ -15,6 +15,15 @@ import asyncio
 import os
 import sys
 
+import sys as _sys
+from pathlib import Path as _Path
+
+# Running `python scripts/foo.py` puts `scripts/` on sys.path, not the repo
+# root, so `import crawler` fails. The repo is deliberately not pip-installed
+# (no packaging step for a project you clone and run), so each script puts the
+# root on the path itself. Without this, every command in the README is wrong.
+_sys.path.insert(0, str(_Path(__file__).resolve().parent.parent))
+
 from crawler.sources import (
     REGISTRY,
     Access,
@@ -28,6 +37,12 @@ BOX = "=" * 76
 
 
 def status() -> int:
+    # Seed from `.env` before reading anything, and report what that did --
+    # "credentials set: none" when a `.env` sits right there unparsed is the
+    # single most confusing thing this script could print.
+    from crawler.credentials import ensure_env_loaded
+
+    env_load = ensure_env_loaded()
     keys = present_keys()
     usable = available(keys_present=keys)
     rest = unavailable(keys_present=keys)
@@ -38,6 +53,12 @@ def status() -> int:
     contact = os.environ.get("CRAWLER_CONTACT", "").strip()
     print(f"  CRAWLER_CONTACT : {contact or 'NOT SET  <- SEC EDGAR needs this'}")
     print(f"  credentials set : {', '.join(sorted(keys)) or 'none'}")
+    print(f"  .env            : {env_load.summary()}")
+    for warning in env_load.warnings:
+        print(f"  !               {warning}")
+    if not keys:
+        print("                    (no credentials -> keyed sources are skipped,")
+        print("                     not failed; see KEYED below for signup URLs)")
     print()
 
     print(f"USABLE NOW ({len(usable)})")

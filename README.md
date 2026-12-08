@@ -329,3 +329,112 @@ still prints it. Sending Basic auth and a bearer token over cleartext puts both
 on the wire in base64. It is `https://` at source now, the connector still
 upgrades a cleartext base as defence in depth, and
 `test_no_registry_api_base_is_plain_http` fails if any entry regresses.
+
+## Credentials
+
+Keys live in the environment, or in a gitignored `.env` at the repo root:
+
+```bash
+cp .env.example .env && chmod 600 .env   # then fill in what you have
+.venv/bin/python scripts/verify_keys.py  # one live call per credential
+```
+
+**The real environment always wins over `.env`.** A stale file beating an
+explicit `NYT_API_KEY=... python -m crawler.cli` would not raise anything — the
+request would succeed against the wrong account, which is the worst kind of bug
+to chase. CI injecting secrets as real environment variables gets the same
+guarantee for free.
+
+Loading happens at the two points where credentials are *read*
+(`sources.present_keys()` and `connectors.base.credential()`), not in each
+`main()`. There is no single entry point here — a crawl CLI, `run_research()`
+called as a library by the `/research` skill, and three scripts — and wiring it
+per-entry-point is a design where the fifth one silently cannot see `.env`.
+
+No credential value ever reaches a log, an error message, a URL or a `repr`;
+`LoadResult` carries variable *names* only. `tests/test_credentials.py` pins
+that with a sentinel.
+
+### Getting the free keys
+
+All four require an account you create yourself — a password you set, email
+verification, and terms accepted in your name.
+
+| Source | Variables | Free tier |
+|---|---|---|
+| [Companies House](https://developer.company-information.service.gov.uk/) | `COMPANIES_HOUSE_KEY` | 600 req / 5 min |
+| [NYT](https://developer.nytimes.com/) | `NYT_API_KEY` | enable **Article Search** on the app |
+| [Adzuna](https://developer.adzuna.com/signup) | `ADZUNA_APP_ID` **+** `ADZUNA_APP_KEY` | both required |
+| [EPO OPS](https://developers.epo.org/) | `EPO_OPS_KEY` **+** `EPO_OPS_SECRET` | 4 GB **per week** |
+
+`verify_keys.py` classifies each outcome rather than printing pass/fail: a
+missing key, a *partial* credential naming the absent half, a rejected key, an
+app whose API product was never enabled, a rate limit, and "200 but the shape
+we parse changed" — which it reports as *our* bug. Absent keys exit 0; only a
+credential that is present and broken exits non-zero, so it works as a
+pre-flight. The EPO probe stops at the OAuth token exchange, which proves the
+credential while spending zero bytes of the 4 GB quota.
+
+## Firecrawl as an alternative transport
+
+`HttpFetcher` sees what `curl` sees: no JavaScript, no PDF text. That is enough
+for a large slice of the useful web — Apple's newsroom ships JSON-LD in the
+served HTML, GOV.UK is server-rendered — and when it is enough it is faster,
+free and auditable end to end.
+
+For the rest, `--fetcher firecrawl` routes the fetch through
+[Firecrawl](https://firecrawl.dev), which renders in a real browser and parses
+PDFs:
+
+```bash
+.venv/bin/python -m crawler.cli https://example.com/spa \
+    --fetcher firecrawl --firecrawl-max-credits 50
+```
+
+**robots.txt and politeness do not move.** `crawl.py` evaluates robots and
+acquires the per-host token bucket *before* calling any fetcher, so a URL the
+orchestrator declines is a URL Firecrawl is never asked for.
+`test_robots_denied_url_never_reaches_firecrawl` re-proves the WSJ property
+against this transport: zero requests sent, zero credits spent.
+
+That redundancy is deliberate. Firecrawl's README says it respects robots.txt;
+its scrape-endpoint reference does not mention robots.txt at all. Either way it
+is a third-party claim about a closed system. This project's guarantee is a
+guarantee because *we* evaluate the rule — delegating it would turn a verified
+property into a promise.
+
+Three choices worth knowing:
+
+- **`formats: ["rawHtml"]`, never `"html"`.** Firecrawl's `html` is *cleaned*,
+  and the cleaning strips `<script>`, `<style>`, `<noscript>`, `<meta>` and
+  `<head>` — which deletes `<script type="application/ld+json">` and the `og:`
+  meta tags, rungs one and two of the three-rung ladder in `parser.py`.
+  Extraction would not error; it would quietly fall back to DOM scraping and
+  get worse.
+- **`maxAge: 0`, not Firecrawl's default of two days.** Otherwise a cached body
+  gets stamped with a fresh `fetched_at`, which corrupts both report dates and
+  the change-rate estimator in `schedule.py`. Caching stays available via
+  `--firecrawl-max-age`; it just has to be asked for.
+- **Credits are money.** One per page, against a free tier of ~1,000/month. So
+  it is opt-in per run, never default, `--firecrawl-max-credits` stops the
+  crawl rather than draining an account, and the run summary reports what was
+  billed. A 402 is its own non-retryable error kind — the one failure that will
+  not fix itself.
+
+### One thing still unverified
+
+Firecrawl documents `rawHtml` as "unmodified HTML as received from the page"
+without saying whether that is captured before or after JavaScript runs. The
+existence of a separate `rawBase64` format, documented as the "original HTTP
+response body", implies `rawHtml` is the rendered DOM — otherwise the two would
+be the same thing. That is an inference, not a measurement.
+
+It is cheaply decidable, so there is an instrument rather than an assumption:
+
+```bash
+.venv/bin/python scripts/firecrawl_probe.py
+```
+
+`quotes.toscrape.com/js/` serves zero `.quote` nodes over HTTP and ten after
+rendering. The probe fetches it both ways and prints which case holds, for one
+credit. Run it before trusting this transport on a JS-heavy target.

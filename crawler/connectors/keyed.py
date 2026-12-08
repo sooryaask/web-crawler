@@ -1160,11 +1160,14 @@ class EpoOpsConnector(HttpConnectorBase):
     secret. As a convenience, `EPO_OPS_KEY` may instead hold `"key:secret"` in
     one value, since EPO's developer portal presents them as a pair.
 
-    **The registry's `api_base` is `http://ops.epo.org/3.2`, and this connector
-    upgrades it to `https://`.** Basic auth and a bearer token over cleartext
-    HTTP would put both on the wire in base64, readable by anything between us
-    and Munich. OPS serves the same API over TLS, so there is no reason to
-    accept that. `sources.py` is frozen, hence the upgrade happens here.
+    **The scheme is forced to `https://`.** The registry now stores
+    `https://ops.epo.org/3.2` -- it previously stored `http://`, copying EPO's
+    own docs, which would have put Basic auth and a bearer token on the wire
+    in base64 for anything between us and Munich to read. That is fixed at
+    source, and `test_no_registry_api_base_is_plain_http` keeps it fixed. The
+    upgrade below stays as defence in depth: it costs one string comparison,
+    and it means a future registry edit or a self-hosted override cannot
+    reintroduce cleartext credentials.
     """
 
     source_key = "epo"

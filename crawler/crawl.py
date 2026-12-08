@@ -98,6 +98,9 @@ class CrawlStats:
     bytes_text: int = 0
     verdict: str | None = None
     repairs: int = 0
+    # Billable third-party fetches (Firecrawl). Stays 0 on the default
+    # transport. Surfaced because a run that spends money must say so.
+    credits: int = 0
 
     @property
     def elapsed(self) -> float:
@@ -126,6 +129,7 @@ class CrawlStats:
             "bytes_text": self.bytes_text,
             "verdict": self.verdict,
             "repairs": self.repairs,
+            "credits": self.credits,
         }
 
 
@@ -531,6 +535,10 @@ class Crawler:
             self._log("interrupted -- flushing partial results")
         finally:
             self.stats.finished_at = datetime.now(timezone.utc)
+            # Ask the transport what it spent. `getattr` rather than an
+            # isinstance check so a future paid transport reports for free by
+            # exposing the same attribute.
+            self.stats.credits = int(getattr(self.fetcher, "credits_used", 0) or 0)
             await self._teardown()
 
         return self.stats
@@ -601,6 +609,10 @@ def build_crawler(
     persist: bool = True,
     spec_name: str = "article",
     resume: bool = True,
+    fetcher_kind: str = "http",
+    firecrawl_max_credits: int | None = None,
+    firecrawl_max_age_ms: int = 0,
+    firecrawl_wait_ms: int = 0,
 ) -> Crawler:
     """Assemble a crawler from the real implementations."""
     from crawler.dedupe import SimHashIndex
@@ -613,7 +625,27 @@ def build_crawler(
     from crawler.traps import TrapDetector
     from crawler.urls import host_of, in_scope
 
-    fetcher = HttpFetcher(config)
+    # The fetcher is a transport choice and nothing more. Note what is NOT
+    # swapped with it: robots.txt is evaluated below and the rate limiter is
+    # acquired in the worker loop, both BEFORE `fetcher.get()` is called. A
+    # URL the orchestrator declines is a URL no transport is asked for, which
+    # is what makes delegating the fetch to a third party defensible -- see
+    # `crawler/firecrawl.py` for the full argument.
+    if fetcher_kind == "firecrawl":
+        from crawler.firecrawl import FirecrawlFetcher
+
+        fetcher: Fetcher = FirecrawlFetcher(
+            config,
+            max_credits=firecrawl_max_credits,
+            max_age_ms=firecrawl_max_age_ms,
+            wait_for_ms=firecrawl_wait_ms,
+        )
+    elif fetcher_kind == "http":
+        fetcher = HttpFetcher(config)
+    else:
+        raise ValueError(
+            f"unknown fetcher {fetcher_kind!r}; expected 'http' or 'firecrawl'"
+        )
     # Robots keeps its own client on purpose: it must apply its own error
     # semantics (4xx => allow all, 5xx => deny all) and must not be subject
     # to the crawl's rate limiter, since it is one request per host.

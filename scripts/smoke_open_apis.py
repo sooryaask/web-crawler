@@ -26,6 +26,15 @@ import sys
 # Importable when run straight from the repo root without installing the package.
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import sys as _sys
+from pathlib import Path as _Path
+
+# Running `python scripts/foo.py` puts `scripts/` on sys.path, not the repo
+# root, so `import crawler` fails. The repo is deliberately not pip-installed
+# (no packaging step for a project you clone and run), so each script puts the
+# root on the path itself. Without this, every command in the README is wrong.
+_sys.path.insert(0, str(_Path(__file__).resolve().parent.parent))
+
 from crawler.connectors.base import Connector, ConnectorResult  # noqa: E402
 from crawler.connectors.govuk import GovUkConnector, OnsConnector  # noqa: E402
 from crawler.connectors.sec import SecConnector  # noqa: E402

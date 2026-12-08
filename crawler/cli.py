@@ -45,6 +45,22 @@ def build_parser() -> argparse.ArgumentParser:
                      help="do not honour robots.txt (impolite; off by default)")
     pol.add_argument("--user-agent", default=USER_AGENT)
 
+    fc = p.add_argument_group("fetcher")
+    fc.add_argument("--fetcher", choices=("http", "firecrawl"), default="http",
+                    help="transport. 'firecrawl' renders JavaScript and parses "
+                         "PDFs via the Firecrawl API, and COSTS CREDITS "
+                         "(one per page). robots.txt and politeness stay local "
+                         "either way")
+    fc.add_argument("--firecrawl-max-credits", type=int, default=None,
+                    metavar="N",
+                    help="stop the crawl after N billed Firecrawl scrapes")
+    fc.add_argument("--firecrawl-max-age", type=int, default=0, metavar="MS",
+                    help="accept a Firecrawl cached body up to MS old. 0 forces "
+                         "a fresh fetch; Firecrawl's own default is 2 days, "
+                         "which would make fetched_at a lie")
+    fc.add_argument("--firecrawl-wait", type=int, default=0, metavar="MS",
+                    help="extra settle time after load, for slow SPAs")
+
     net = p.add_argument_group("network")
     net.add_argument("--timeout", type=float, default=20.0)
     net.add_argument("--max-retries", type=int, default=3)
@@ -117,6 +133,10 @@ def main(argv: list[str] | None = None) -> int:
             persist=not args.no_persist,
             spec_name=args.spec,
             resume=not args.fresh,
+            fetcher_kind=args.fetcher,
+            firecrawl_max_credits=args.firecrawl_max_credits,
+            firecrawl_max_age_ms=args.firecrawl_max_age,
+            firecrawl_wait_ms=args.firecrawl_wait,
         )
     )
 
@@ -135,6 +155,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  statuses       {d['statuses']}")
         print(f"  errors         {d['errors']}")
         print(f"  elapsed        {d['elapsed_s']}s  ({d['pages_per_sec']} pages/s)")
+        if d.get("credits"):
+            print(f"  firecrawl      {d['credits']} credits billed")
 
     # Exit non-zero when the Tier 2 reviewer says extraction is broken, so this
     # can gate a pipeline. A reviewer that could not RUN is not a gate.
