@@ -63,7 +63,7 @@ async def test_full_pipeline_produces_a_cited_report(tmp_path, monkeypatch):
         ]),
     }
     monkeypatch.setattr("crawler.research._connector_for",
-                        lambda k: scripted.get(k, _Conn(k, ok=False,
+                        lambda k, archive=None: scripted.get(k, _Conn(k, ok=False,
                                                         reason="not wired")))
 
     brief = ResearchBrief(
@@ -95,7 +95,7 @@ async def test_full_pipeline_produces_a_cited_report(tmp_path, monkeypatch):
 @pytest.mark.asyncio
 async def test_unreachable_sources_survive_into_the_report(tmp_path, monkeypatch):
     """A gap that disappears between plan and report is a silent lie."""
-    monkeypatch.setattr("crawler.research._connector_for", lambda k: None)
+    monkeypatch.setattr("crawler.research._connector_for", lambda k, archive=None: None)
     brief = ResearchBrief("q", want=("funding", "news", "hiring"))
     plan = build_plan(brief, keys=set())
     results = await execute(plan)

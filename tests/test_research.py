@@ -211,7 +211,7 @@ class _FakeConn:
 @pytest.mark.asyncio
 async def test_execute_collects_results_and_closes_connectors(monkeypatch):
     conn = _FakeConn("govuk")
-    monkeypatch.setattr("crawler.research._connector_for", lambda k: conn)
+    monkeypatch.setattr("crawler.research._connector_for", lambda k, archive=None: conn)
     plan = build_plan(ResearchBrief("q", want=("policy",)), keys=set())
     results = await execute(plan)
     assert any(r.ok and r.count == 2 for r in results)
@@ -222,7 +222,7 @@ async def test_execute_collects_results_and_closes_connectors(monkeypatch):
 async def test_a_raising_connector_does_not_sink_the_run(monkeypatch):
     """One source being broken must not lose the other eleven."""
     monkeypatch.setattr("crawler.research._connector_for",
-                        lambda k: _FakeConn(k, raises=True))
+                        lambda k, archive=None: _FakeConn(k, raises=True))
     plan = build_plan(ResearchBrief("q", want=("policy",)), keys=set())
     results = await execute(plan)
     assert results and all(not r.ok for r in results if r.source_key == "govuk")
@@ -233,7 +233,7 @@ async def test_a_raising_connector_does_not_sink_the_run(monkeypatch):
 @pytest.mark.asyncio
 async def test_connector_returning_the_wrong_type_is_an_error_not_a_crash(monkeypatch):
     monkeypatch.setattr("crawler.research._connector_for",
-                        lambda k: _FakeConn(k, bad_return=True))
+                        lambda k, archive=None: _FakeConn(k, bad_return=True))
     plan = build_plan(ResearchBrief("q", want=("policy",)), keys=set())
     results = await execute(plan)
     assert any("not ConnectorResult" in r.reason for r in results)
@@ -241,7 +241,7 @@ async def test_connector_returning_the_wrong_type_is_an_error_not_a_crash(monkey
 
 @pytest.mark.asyncio
 async def test_missing_connector_is_reported(monkeypatch):
-    monkeypatch.setattr("crawler.research._connector_for", lambda k: None)
+    monkeypatch.setattr("crawler.research._connector_for", lambda k, archive=None: None)
     plan = build_plan(ResearchBrief("q", want=("policy",)), keys=set())
     results = await execute(plan)
     assert any("not available" in r.reason for r in results)
@@ -250,7 +250,7 @@ async def test_missing_connector_is_reported(monkeypatch):
 @pytest.mark.asyncio
 async def test_skipped_sources_appear_in_results_for_the_reachability_table(monkeypatch):
     """The report needs the full intended breadth, not just what was tried."""
-    monkeypatch.setattr("crawler.research._connector_for", lambda k: _FakeConn(k))
+    monkeypatch.setattr("crawler.research._connector_for", lambda k, archive=None: _FakeConn(k))
     plan = build_plan(ResearchBrief("q", want=("funding", "news")), keys=set())
     results = await execute(plan)
     keys = {r.source_key for r in results}

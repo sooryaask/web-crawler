@@ -89,6 +89,7 @@ class CrawlConnector:
         *,
         config: CrawlConfig | None = None,
         max_pages: int = 25,
+        archive: Any = None,
     ) -> None:
         if source.access not in (Access.CRAWL, Access.OPEN_API):
             raise ValueError(
@@ -97,6 +98,12 @@ class CrawlConnector:
             )
         self.source = source
         self.max_pages = max_pages
+        # Optional `crawler.archive.Archive`. The page bytes are only in hand
+        # here, inside the fetch loop -- by the time a Finding exists the HTML
+        # has been reduced to extracted fields, and by the time the manifest
+        # is written even those are gone. If the evidence is not captured at
+        # this exact point it is not captured at all.
+        self.archive = archive
         self.config = config or CrawlConfig(
             timeout=20,
             max_retries=2,
@@ -228,6 +235,13 @@ class CrawlConnector:
                 requests += 1
                 if isinstance(page, FetchError) or not page.ok or not page.is_html:
                     continue
+                if self.archive is not None:
+                    try:
+                        self.archive.save_page(page)
+                    except Exception:
+                        # Evidence capture must never cost a finding. A full
+                        # disk is a reason to lose the archive, not the run.
+                        pass
                 rec = extractor.extract(page)
                 title = (rec.fields.get("headline") or "").strip()
                 if not title:

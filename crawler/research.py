@@ -350,7 +350,7 @@ def _methods_for(
 # --------------------------------------------------------------------------
 
 
-def _connector_for(key: str):
+def _connector_for(key: str, archive: Any = None):
     """Lazily construct a connector. Returns None when not implemented yet.
 
     Lazy and forgiving on purpose: this module must remain importable and a run
@@ -400,7 +400,7 @@ def _connector_for(key: str):
         if src is not None and src.access is Access.CRAWL:
             from crawler.connectors.crawl import CrawlConnector
 
-            return CrawlConnector(src)
+            return CrawlConnector(src, archive=archive)
     except Exception:
         return None
     return None
@@ -436,7 +436,9 @@ async def _run_task(conn: Any, task: Task) -> ConnectorResult:
         )
 
 
-async def execute(plan: ResearchPlan, *, concurrency: int = 4) -> list[ConnectorResult]:
+async def execute(
+    plan: ResearchPlan, *, concurrency: int = 4, archive: Any = None
+) -> list[ConnectorResult]:
     """Run every task, grouping by source so one connector is reused.
 
     Tasks for DIFFERENT sources run concurrently; tasks for the SAME source run
@@ -452,7 +454,7 @@ async def execute(plan: ResearchPlan, *, concurrency: int = 4) -> list[Connector
 
     async def run_source(key: str, tasks: list[Task]) -> list[ConnectorResult]:
         async with sem:
-            conn = _connector_for(key)
+            conn = _connector_for(key, archive=archive)
             if conn is None:
                 return [ConnectorResult(
                     key, False, reason="connector not available in this build",
@@ -510,7 +512,12 @@ def collect_findings(
 
 
 async def run_research(
-    brief: ResearchBrief, *, run_dir: Path | None = None, concurrency: int = 4
+    brief: ResearchBrief,
+    *,
+    run_dir: Path | None = None,
+    concurrency: int = 4,
+    archive: bool = True,
+    archive_max_mb: float = 64.0,
 ) -> dict[str, Any]:
     """Plan, execute and write a report. Returns the paths and a summary."""
     started = datetime.now(timezone.utc)
@@ -523,7 +530,10 @@ async def run_research(
         __import__("json").dumps(plan.to_dict(), indent=2, default=str)
     )
 
-    results = await execute(plan, concurrency=concurrency)
+    from crawler.archive import Archive
+
+    evidence = Archive(run_dir, enabled=archive, max_total_mb=archive_max_mb)
+    results = await execute(plan, concurrency=concurrency, archive=evidence)
 
     from crawler.report import RunSummary, dedupe_findings, write
 
@@ -533,6 +543,12 @@ async def run_research(
     # Fold the deduped set back so the report renders from one list.
     for r in results:
         r.findings = [f for f in r.findings if f in findings] if r.ok else r.findings
+
+    # Index the findings the report will actually show, not every finding
+    # fetched: an entry for a deduped-away duplicate would point the reader at
+    # a claim the report does not make.
+    evidence.record_all(findings)
+    evidence_index = evidence.write()
 
     summary = RunSummary(
         question=brief.question,
@@ -548,4 +564,6 @@ async def run_research(
         "plan": plan,
         "results": results,
         "findings": findings,
+        "evidence": evidence.summary(),
+        "evidence_index": evidence_index,
     }
