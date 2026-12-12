@@ -182,3 +182,42 @@ async def test_max_pages_is_a_real_ceiling(site, tmp_path):
     # Workers already in flight may finish, so allow a small overshoot bounded
     # by the worker count -- but not an unbounded one.
     assert 7 <= stats.fetched <= 7 + 2
+
+
+# -- a sitemap is a seed --------------------------------------------------
+
+def test_a_sitemap_only_crawl_is_scoped_to_the_sitemaps_host():
+    """Regression: with no `seeds`, `seed_host` was None, `in_scope` had
+    nothing to compare against and admitted every http(s) URL discovered.
+    A `--sitemap https://www.apple.com/...` run walked off to apps.apple.com
+    and icloud.com and spent its page budget there."""
+    from crawler.contracts import CrawlConfig
+    from crawler.crawl import build_crawler
+
+    cfg = CrawlConfig(
+        sitemaps=("https://www.apple.com/newsroom/sitemap.xml",),
+        max_pages=5,
+        validate_agent=False,
+    )
+    crawler = build_crawler(cfg, persist=False, resume=False)
+    scope = crawler.frontier._in_scope_fn
+
+    assert scope("https://www.apple.com/newsroom/an-article/") is True
+    assert scope("https://apps.apple.com/us/app/apple-store/id375380948") is False
+    assert scope("https://www.icloud.com/") is False
+    assert scope("https://support.apple.com/apple-vision-pro") is False
+
+
+def test_an_explicit_seed_still_wins_over_the_sitemap_host():
+    from crawler.contracts import CrawlConfig
+    from crawler.crawl import build_crawler
+
+    cfg = CrawlConfig(
+        seeds=("https://example.org/start",),
+        sitemaps=("https://other.test/sitemap.xml",),
+        max_pages=5,
+        validate_agent=False,
+    )
+    scope = build_crawler(cfg, persist=False, resume=False).frontier._in_scope_fn
+    assert scope("https://example.org/page") is True
+    assert scope("https://other.test/page") is False

@@ -652,7 +652,15 @@ def build_crawler(
     robots = Robots(config) if config.respect_robots else None
     limiter = HostRateLimiter(config)
 
-    seed_host = host_of(config.seeds[0]) if config.seeds else None
+    # A sitemap is a seed. Without this fallback a `--sitemap`-only run has
+    # no seed host, `in_scope` has nothing to compare against, and it admits
+    # every http(s) URL it finds -- so "crawl this sitemap" quietly means
+    # "crawl the whole web". Observed against Apple Newsroom: the run left
+    # the newsroom entirely and spent its budget on apps.apple.com,
+    # icloud.com and support.apple.com, collecting four 403s on the way.
+    _origin = (config.seeds[0] if config.seeds
+               else config.sitemaps[0] if config.sitemaps else None)
+    seed_host = host_of(_origin) if _origin else None
 
     def scope(url: str) -> bool:
         return in_scope(
