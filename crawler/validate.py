@@ -113,6 +113,13 @@ _PAYWALL_PHRASES = (
     "register to read", "sign up to read", "unlock this article",
 )
 
+# How much text may follow a paywall phrase before the body is evidently not
+# truncated, and how long a body may be before it is evidently complete. A
+# real teaser is one or two paragraphs; 3,000 characters is generous for one.
+_PAYWALL_TAIL_CHARS = 300
+_PAYWALL_TAIL_RATIO = 0.12
+_PAYWALL_MAX_BODY = 3_000
+
 _DATE_FORMATS = (
     "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%SZ",
     "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%Y/%m/%d",
@@ -209,11 +216,48 @@ def _looks_boilerplate(value: str) -> str | None:
 
 
 def _looks_paywalled(value: str) -> str | None:
+    """The phrase that shows this body was cut off at a paywall, or None.
+
+    Matching the phrase anywhere in the body is not enough, and produced a
+    false positive on an Apple Newsroom press release about Apple Arcade:
+    "this offer is available to new subscribers only" is a subscription
+    product's own marketing, and 1,515 characters of article followed it.
+
+    Truncation means the text *stops* at the wall, so two things must hold:
+
+    * **The phrase is at the end.** If a quarter of the article comes after
+      it, nothing was truncated there. A little trailing footer is allowed,
+      because extractors pick up some site chrome after the wall.
+    * **The body is short.** A long body is an article that was delivered,
+      whatever its footer invites you to subscribe to. Without this, any
+      full-length piece ending in a newsletter plug would flag.
+
+    Both are needed. Position alone misreads a footer on a complete article;
+    length alone misreads a genuinely short one.
+    """
     low = _norm(value).casefold()
+    n = len(low)
+    if not n or n > _PAYWALL_MAX_BODY:
+        return None
+
+    # The phrase that ends latest, not the first one listed. A teaser often
+    # names the wall twice -- "Subscribers only ... Already a subscriber?" --
+    # and the one the text actually stops at is the later. Choosing by tuple
+    # order instead would make the reported phrase depend on how
+    # `_PAYWALL_PHRASES` happens to be written.
+    best: tuple[int, str] | None = None
     for phrase in _PAYWALL_PHRASES:
-        if phrase in low:
-            return phrase
-    return None
+        at = low.rfind(phrase)
+        if at != -1 and (best is None or at + len(phrase) > best[0]):
+            best = (at + len(phrase), phrase)
+    if best is None:
+        return None
+
+    # On a body shorter than the tail allowance this test cannot fail, which
+    # is the right answer: a couple of hundred characters mentioning a
+    # paywall is a teaser wherever the phrase sits in it.
+    allowed_tail = max(_PAYWALL_TAIL_CHARS, int(n * _PAYWALL_TAIL_RATIO))
+    return best[1] if n - best[0] <= allowed_tail else None
 
 
 def parse_date(value: Any) -> datetime | None:

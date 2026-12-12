@@ -360,3 +360,84 @@ def test_custom_spec_is_honoured():
     r = Record(url="https://x/", host="x", fields={"sku": "AB"})
     f = validate_record(r, spec)
     assert "too_short:sku" in f
+
+
+# -- paywall detection: truncation, not mere mention -----------------------
+
+# Lifted verbatim from the Apple Newsroom press release that produced the
+# false positive, so the regression is pinned to the text that caused it.
+_APPLE_ARCADE_TAIL = (
+    "Apple Arcade is available on iPhone, iPad, Mac, Apple TV and Apple Vision "
+    "Pro. Games require hardware and software compatibility. Some content may "
+    "not be available in all areas. This offer is available to new subscribers "
+    "only. One subscription covers one Family Sharing group. The offer is good "
+    "for three months and renews automatically until cancelled. Terms apply. "
+) + ("Players can explore the snowy valley, trade gifts with neighbours and "
+     "uncover the hidden workshop in this season's update. ") * 12
+
+
+def test_a_subscription_products_own_marketing_is_not_a_paywall():
+    """Regression: 'subscribers only' matched anywhere in the body, so an
+    Apple Arcade press release flagged as truncated with 27% of the article
+    still to come."""
+    from crawler.validate import _looks_paywalled
+
+    assert "subscribers only" in _APPLE_ARCADE_TAIL.casefold()
+    assert _looks_paywalled(_APPLE_ARCADE_TAIL) is None
+
+
+def test_a_genuine_teaser_cut_off_at_the_wall_still_flags():
+    from crawler.validate import _looks_paywalled
+
+    teaser = (
+        "The committee met on Tuesday to consider the outlook for inflation. "
+        "Officials signalled that rates would stay restrictive into next year. "
+        "Subscribe to continue reading."
+    )
+    assert _looks_paywalled(teaser) == "subscribe to continue reading"
+
+
+def test_a_little_site_chrome_after_the_wall_is_tolerated():
+    from crawler.validate import _looks_paywalled
+
+    teaser = (
+        "Officials signalled that rates would stay restrictive into next year. "
+        "Subscribe to read. "
+        "Already a subscriber? Sign in. Contact us. Privacy policy. Cookies."
+    )
+    assert _looks_paywalled(teaser) is not None
+
+
+def test_a_full_length_article_ending_in_a_subscription_plug_does_not_flag():
+    """A long body is an article that was delivered, whatever its footer says."""
+    from crawler.validate import _looks_paywalled
+
+    article = ("The committee weighed the evidence carefully in its meeting. " * 90
+               + "Start your free trial.")
+    assert len(article) > 3_000
+    assert _looks_paywalled(article) is None
+
+
+def test_the_phrase_must_be_near_the_end():
+    from crawler.validate import _looks_paywalled
+
+    body = ("Subscribers only. "
+            + "Then the article continues at length for many more words. " * 20)
+    assert _looks_paywalled(body) is None
+
+
+def test_the_last_mention_is_the_one_that_counts():
+    """A teaser often names the wall twice: the pitch, then the sign-in link."""
+    from crawler.validate import _looks_paywalled
+
+    teaser = ("Subscribers only. The committee met on Tuesday to consider the "
+              "outlook for inflation and signalled a longer pause. "
+              "Already a subscriber?")
+    assert _looks_paywalled(teaser) == "already a subscriber"
+
+
+def test_an_empty_body_does_not_flag():
+    from crawler.validate import _looks_paywalled
+
+    assert _looks_paywalled("") is None
+    assert _looks_paywalled("   ") is None
